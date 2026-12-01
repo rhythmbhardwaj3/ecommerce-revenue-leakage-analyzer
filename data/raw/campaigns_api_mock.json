@@ -1,0 +1,62 @@
+{
+  "status": "ok",
+  "api_version": "v2.1",
+  "source": "mock_marketing_campaigns_api",
+  "fetched_at": "2026-10-15T09:30:00Z",
+  "campaigns": [
+    {
+      "campaign_id": "CAMP-NONE",
+      "campaign_name": "Organic / Direct",
+      "channel": "Direct",
+      "discount_pct": 0.0,
+      "ad_spend": 0.0,
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31"
+    },
+    {
+      "campaign_id": "CAMP-SPRING20",
+      "campaign_name": "Spring Refresh 20%",
+      "channel": "Email",
+      "discount_pct": 0.2,
+      "ad_spend": 1450.0,
+      "start_date": "2026-03-01",
+      "end_date": "2026-05-31"
+    },
+    {
+      "campaign_id": "CAMP-SUMMER15",
+      "campaign_name": "Summer Flash 15%",
+      "channel": "Paid Social",
+      "discount_pct": 0.15,
+      "ad_spend": 2600.0,
+      "start_date": "2026-06-01",
+      "end_date": "2026-08-31"
+    },
+    {
+      "campaign_id": "CAMP-VIP25",
+      "campaign_name": "VIP Loyalty Exclusive 25%",
+      "channel": "Email",
+      "discount_pct": 0.25,
+      "ad_spend": 900.0,
+      "start_date": "2026-04-01",
+      "end_date": "2026-10-31"
+    },
+    {
+      "campaign_id": "CAMP-MEGA30",
+      "campaign_name": "Mega Clearance 30%",
+      "channel": "Search Ads",
+      "discount_pct": 0.3,
+      "ad_spend": 3800.0,
+      "start_date": "2026-07-01",
+      "end_date": "2026-09-30"
+    },
+    {
+      "campaign_id": "CAMP-WELCOME10",
+      "campaign_name": "New Customer 10% Off",
+      "channel": "Affiliate",
+      "discount_pct": 0.1,
+      "ad_spend": 1100.0,
+      "start_date": "2026-01-01",
+      "end_date": "2026-10-31"
+    }
+  ]
+}

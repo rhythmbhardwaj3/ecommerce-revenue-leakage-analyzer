@@ -1,0 +1,459 @@
+event_id,order_id,delivery_date,delivery_status,refund_amount,refund_reason
+EVT-00001,ORD-10001,03-12-2026,Delivered,0.0,None
+EVT-00002,ORD-10002,2026-04-25,Delivered_Returned,36.99,Wrong Size
+EVT-00003,ORD-10003,2026-08-16,Delivered,0.0,None
+EVT-00004,ORD-10004,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00005,ORD-10005,2026-09-09,Delivered,0.0,None
+EVT-00006,ORD-10006,2026-05-18,Delivered,0.0,None
+EVT-00007,ORD-10007,2026-05-26,Delivered,0.0,None
+EVT-00008,ORD-10008,2026-08-26,Delivered,0.0,None
+EVT-00009,ORD-10009,2026-06-16,Delivered,0.0,None
+EVT-00010,ORD-10010,06-30-2026,Delivered,0.0,None
+EVT-00011,ORD-10011,2026-06-27,Delivered,0.0,None
+EVT-00012,ORD-10012,2026-03-26,Delivered,0.0,None
+EVT-00013,ORD-10013,19/09/2026,Delivered,0.0,None
+EVT-00014,ORD-10014,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00015,ORD-10015,,In Transit,0.0,None
+EVT-00016,ORD-10016,2026-06-13,Delivered,0.0,None
+EVT-00017,ORD-10017,2026-05-02,Delivered,0.0,None
+EVT-00018,ORD-10018,2026-04-27,Delivered,0.0,None
+EVT-00019,ORD-10019,2026-08-28,Delivered_Returned,249.97,Not as Described
+EVT-00020,ORD-10020,2026-06-01,Delivered,0.0,None
+EVT-00021,ORD-10021,2026-04-13,Delivered,0.0,None
+EVT-00022,ORD-10022,2026-05-14,Delivered_Returned,164.97,Wrong Size
+EVT-00023,ORD-10023,2026-05-14,Delivered_Returned,34.99,Wrong Size
+EVT-00024,ORD-10024,2026-09-26,Delivered,0.0,None
+EVT-00025,ORD-10025,2026-05-14,Delivered,0.0,None
+EVT-00026,ORD-10026,2026-07-17,Delivered,5.19,Late Delivery Credit
+EVT-00027,ORD-10027,2026-09-14,Delivered,8.92,Price Match
+EVT-00028,ORD-10028,2026-08-29,Delivered,0.0,None
+EVT-00029,ORD-10029,2026-07-15,Delivered,0.0,None
+EVT-00030,ORD-10030,17/04/2026,Delivered,15.83,Damaged Packaging
+EVT-00031,ORD-10031,,Delivered,0.0,None
+EVT-00032,ORD-10032,2026-08-31,Delivered,0.0,None
+EVT-00033,ORD-10033,,In Transit,0.0,None
+EVT-00034,ORD-10034,,In Transit,0.0,None
+EVT-00035,ORD-10035,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00036,ORD-10036,2026-06-17,Delivered_Returned,38.13,Partial Return
+EVT-00037,ORD-10037,2026-04-09,Delivered_Returned,119.97,Defective Item
+EVT-00038,ORD-10038,2026-04-03,Delivered,0.0,None
+EVT-00039,ORD-10039,2026-08-03,Delivered,0.0,None
+EVT-00040,ORD-10040,,In Transit,0.0,None
+EVT-00041,ORD-10041,02-Sep-2026,Delivered,0.0,None
+EVT-00042,ORD-10042,2026-04-05,Delivered,0.0,None
+EVT-00043,ORD-10043,03-25-2026,Delivered,66.98,Price Match
+EVT-00044,ORD-10044,,In Transit,0.0,None
+EVT-00045,ORD-10045,2026-05-22,Delivered,0.0,None
+EVT-00046,ORD-10046,2026-05-02,Delivered,0.0,None
+EVT-00047,ORD-10047,2026-05-23,Delivered,0.0,None
+EVT-00048,ORD-10048,2026-06-13,Delivered,0.0,None
+EVT-00049,ORD-10049,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00050,ORD-10050,19/05/2026,Delivered,0.0,None
+EVT-00051,ORD-10051,,In Transit,0.0,None
+EVT-00052,ORD-10052,07-01-2026,Delivered,0.0,None
+EVT-00053,ORD-10053,2026-05-01,Delivered,0.0,None
+EVT-00054,ORD-10054,2026-04-09,Delivered,0.0,None
+EVT-00055,ORD-10055,2026-06-15,Delivered_Returned,483.94,Defective Item
+EVT-00056,ORD-10056,2026-03-27,Delivered,0.0,None
+EVT-00057,ORD-10057,05/03/2026,Delivered,0.0,None
+EVT-00058,ORD-10058,2026-03-11,Delivered,0.0,None
+EVT-00059,ORD-10059,2026-08-07,Delivered,0.0,None
+EVT-00060,ORD-10060,2026-05-17,Delivered,0.0,None
+EVT-00061,ORD-10061,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00062,ORD-10062,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00063,ORD-10063,2026-07-26,Delivered,0.0,None
+EVT-00064,ORD-10064,11/07/2026,Delivered,0.0,None
+EVT-00065,ORD-10065,09-30-2026,Delivered,0.0,None
+EVT-00066,ORD-10066,2026-04-11,Delivered,55.1,Duplicate Refund Entry Error
+EVT-00067,ORD-10067,2026-09-06,Delivered,0.0,None
+EVT-00068,ORD-10068,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00069,ORD-10069,,In Transit,0.0,None
+EVT-00070,ORD-10070,2026-09-25,Delivered,0.0,None
+EVT-00071,ORD-10071,,In Transit,0.0,None
+EVT-00072,ORD-10072,02-Jun-2026,Delivered,0.0,None
+EVT-00073,ORD-10073,06/05/2026,Delivered,0.0,None
+EVT-00074,ORD-10074,16/08/2026,Delivered,0.0,None
+EVT-00075,ORD-10075,2026-07-14,Delivered,0.0,None
+EVT-00076,ORD-10076,15-Mar-2026,Delivered,10.46,Late Delivery Credit
+EVT-00077,ORD-10077,2026-09-02,Delivered,5.15,Damaged Packaging
+EVT-00078,ORD-10078,2026-05-31,Delivered,0.0,None
+EVT-00079,ORD-10079,05-Sep-2026,Delivered_Returned,20.24,Partial Return
+EVT-00080,ORD-10080,2026-06-19,Delivered,0.0,None
+EVT-00081,ORD-10081,19/07/2026,Delivered,0.0,None
+EVT-00082,ORD-10082,03-17-2026,Delivered,0.0,None
+EVT-00083,ORD-10083,,In Transit,0.0,None
+EVT-00084,ORD-10084,2026-03-19,Delivered,0.0,None
+EVT-00085,ORD-10085,02/06/2026,Delivered_Returned,469.96,Wrong Size
+EVT-00086,ORD-10086,2026-09-02,Delivered_Returned,149.99,Wrong Size
+EVT-00087,ORD-10087,2026-05-19,Delivered,0.0,None
+EVT-00088,ORD-10088,2026-04-12,Delivered,0.0,None
+EVT-00089,ORD-10089,2026-07-27,Delivered,0.0,None
+EVT-00090,ORD-10090,2026-05-28,Delivered,0.0,None
+EVT-00091,ORD-10091,2026-03-16,Delivered,125.62,Damaged Packaging
+EVT-00092,ORD-10092,2026-09-21,Delivered,0.0,None
+EVT-00093,ORD-10093,2026-07-10,Delivered,0.0,None
+EVT-00094,ORD-10094,2026-05-19,Delivered,0.0,None
+EVT-00095,ORD-10095,,In Transit,0.0,None
+EVT-00096,ORD-10096,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00097,ORD-10097,2026-07-31,Delivered,0.0,None
+EVT-00098,ORD-10098,20-Sep-2026,Delivered,0.0,None
+EVT-00099,ORD-10099,2026-08-25,Delivered,0.0,None
+EVT-00100,ORD-10100,,In Transit,0.0,None
+EVT-00101,ORD-10101,2026-09-07,Delivered,0.0,None
+EVT-00102,ORD-10102,06-25-2026,Delivered,0.0,None
+EVT-00103,ORD-10103,2026-04-26,Delivered,0.0,None
+EVT-00104,ORD-10104,2026-08-09,Delivered,0.0,None
+EVT-00105,ORD-10105,2026-05-17,Delivered,0.0,None
+EVT-00106,ORD-10106,2026-05-31,Delivered,19.25,Late Delivery Credit
+EVT-00107,ORD-10107,30/06/2026,Delivered,0.0,None
+EVT-00108,ORD-10108,,In Transit,0.0,None
+EVT-00109,ORD-10109,2026-08-24,Delivered,24.04,Damaged Packaging
+EVT-00110,ORD-10110,17/05/2026,Delivered,0.0,None
+EVT-00111,ORD-10111,2026-09-16,Delivered,0.0,None
+EVT-00112,ORD-10112,2026-04-10,Delivered,-25.0,None
+EVT-00113,ORD-10113,10/06/2026,Delivered,0.0,None
+EVT-00114,ORD-10114,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00115,ORD-10115,2026-06-27,Delivered,0.0,None
+EVT-00116,ORD-10116,2026-07-08,Delivered,0.0,None
+EVT-00117,ORD-10117,2026-05-18,Delivered,22.87,Damaged Packaging
+EVT-00118,ORD-10118,2026-10-03,Delivered,0.0,None
+EVT-00119,ORD-10119,2026-05-12,Delivered_Returned,110.97,Wrong Size
+EVT-00120,ORD-10120,03/09/2026,Delivered,0.0,None
+EVT-00121,ORD-10121,18/08/2026,Delivered,0.0,None
+EVT-00122,ORD-10122,2026-05-20,Delivered_Returned,39.6,Partial Return
+EVT-00123,ORD-10123,05/07/2026,Delivered,0.0,None
+EVT-00124,ORD-10124,2026-06-14,Delivered_Returned,89.97,Wrong Size
+EVT-00125,ORD-10125,2026-05-20,Delivered,0.0,None
+EVT-00126,ORD-10126,19/09/2026,Delivered,0.0,None
+EVT-00127,ORD-10127,2026-09-02,Delivered,0.0,None
+EVT-00128,ORD-10128,2026-07-30,Delivered,0.0,None
+EVT-00129,ORD-10129,13/07/2026,Delivered,0.0,None
+EVT-00130,ORD-10130,14-Sep-2026,Delivered,0.0,None
+EVT-00131,ORD-10131,,In Transit,0.0,None
+EVT-00132,ORD-10132,2026-04-07,Delivered,0.0,None
+EVT-00133,ORD-10133,2026-05-05,Delivered,9.19,Damaged Packaging
+EVT-00134,ORD-10134,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00135,ORD-10135,08-01-2026,Delivered,0.0,None
+EVT-00136,ORD-10136,2026-08-26,Delivered,0.0,None
+EVT-00137,ORD-10137,2026-09-16,Delivered,0.0,None
+EVT-00138,ORD-10138,2026-05-30,Delivered,0.0,None
+EVT-00139,ORD-10139,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00140,ORD-10140,2026-04-27,Delivered,0.0,None
+EVT-00141,ORD-10141,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00142,ORD-10142,2026-05-22,Delivered,0.0,None
+EVT-00143,ORD-10143,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00144,ORD-10144,06-21-2026,Delivered,0.0,None
+EVT-00145,ORD-10145,,Delivered,0.0,None
+EVT-00146,ORD-10146,2026-04-02,Delivered_Returned,119.99,Not as Described
+EVT-00147,ORD-10147,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00148,ORD-10148,2026-09-02,Delivered,37.23,Damaged Packaging
+EVT-00149,ORD-10149,2026-07-27,Delivered,0.0,None
+EVT-00150,ORD-10150,2026-08-23,Delivered_Returned,112.54,Partial Return
+EVT-00151,ORD-10151,,In Transit,0.0,None
+EVT-00152,ORD-10152,04/08/2026,Delivered,0.0,None
+EVT-00153,ORD-10153,2026-05-26,Delivered,0.0,None
+EVT-00154,ORD-10154,2026-03-30,Delivered,0.0,None
+EVT-00155,ORD-10155,2026-04-15,Delivered,0.0,None
+EVT-00156,ORD-10156,15-Aug-2026,Delivered,36.84,Price Match
+EVT-00157,ORD-10157,2026-07-06,Delivered,0.0,None
+EVT-00158,ORD-10158,,In Transit,0.0,None
+EVT-00159,ORD-10159,2026-10-01,Delivered_Returned,147.5,Partial Return
+EVT-00160,ORD-10160,2026-07-22,Delivered,0.0,None
+EVT-00161,ORD-10161,,In Transit,0.0,None
+EVT-00162,ORD-10162,2026-08-28,Delivered,0.0,None
+EVT-00163,ORD-10163,,In Transit,0.0,None
+EVT-00164,ORD-10164,2026-03-16,Delivered_Returned,59.69,Partial Return
+EVT-00165,ORD-10165,2026-08-16,Delivered,0.0,None
+EVT-00166,ORD-10166,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00167,ORD-10167,27/05/2026,Delivered,0.0,None
+EVT-00168,ORD-10168,2026-03-27,Delivered,0.0,None
+EVT-00169,ORD-10169,29-Aug-2026,Delivered_Returned,55.98,Defective Item
+EVT-00170,ORD-10170,24/07/2026,Delivered,0.0,None
+EVT-00171,ORD-10171,16/05/2026,Delivered,0.0,None
+EVT-00172,ORD-10172,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00173,ORD-10173,2026-06-27,Delivered_Returned,129.97,Defective Item
+EVT-00174,ORD-10174,30-Jul-2026,Delivered,0.0,None
+EVT-00175,ORD-10175,,In Transit,0.0,None
+EVT-00176,ORD-10176,2026-09-13,Delivered_Returned,16.17,Partial Return
+EVT-00177,ORD-10177,,In Transit,0.0,None
+EVT-00178,ORD-10178,2026-09-26,Delivered,0.0,None
+EVT-00179,ORD-10179,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00180,ORD-10180,,In Transit,0.0,None
+EVT-00181,ORD-10181,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00182,ORD-10182,05/03/2026,Delivered,19.62,Damaged Packaging
+EVT-00183,ORD-10183,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00184,ORD-10184,18/06/2026,Delivered,0.0,None
+EVT-00185,ORD-10185,25/03/2026,Delivered,0.0,None
+EVT-00186,ORD-10186,2026-09-20,Delivered_Returned,324.08,Partial Return
+EVT-00187,ORD-10187,08-24-2026,Delivered,0.0,None
+EVT-00188,ORD-10188,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00189,ORD-10189,2026-07-19,Delivered,6.26,Damaged Packaging
+EVT-00190,ORD-10190,2026-08-10,Delivered,0.0,None
+EVT-00191,ORD-10191,2026-09-22,Delivered_Returned,109.99,Not as Described
+EVT-00192,ORD-10192,2026-03-17,Delivered,0.0,None
+EVT-00193,ORD-10193,2026-04-15,Delivered,0.0,None
+EVT-00194,ORD-10194,2026-06-09,Delivered,0.0,None
+EVT-00195,ORD-10195,09-19-2026,Delivered,47.06,Price Match
+EVT-00196,ORD-10196,,In Transit,0.0,None
+EVT-00197,ORD-10197,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00198,ORD-10198,2026-07-15,Delivered,0.0,None
+EVT-00199,ORD-10199,,In Transit,40.59,Duplicate Refund Entry Error
+EVT-00200,ORD-10200,2026-04-27,Delivered,0.0,None
+EVT-00201,ORD-10201,2026-06-16,Delivered,0.0,None
+EVT-00202,ORD-10202,2026-04-03,Delivered,120.47,Damaged Packaging
+EVT-00203,ORD-10203,2026-03-28,Delivered_Returned,186.97,Wrong Size
+EVT-00204,ORD-10204,2026-04-14,Delivered,0.0,None
+EVT-00205,ORD-10205,2026-09-22,Delivered,0.0,None
+EVT-00206,ORD-10206,2026-05-18,Delivered,0.0,None
+EVT-00207,ORD-10207,2026-08-02,Delivered_Returned,8.09,Partial Return
+EVT-00208,ORD-10208,,In Transit,0.0,None
+EVT-00209,ORD-10209,2026-04-30,Delivered,0.0,None
+EVT-00210,ORD-10210,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00211,ORD-10211,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00212,ORD-10212,2026-08-24,Delivered,0.0,None
+EVT-00213,ORD-10213,13-Mar-2026,Delivered,0.0,None
+EVT-00214,ORD-10214,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00215,ORD-10215,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00216,ORD-10216,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00217,ORD-10217,27-Mar-2026,Delivered,0.0,None
+EVT-00218,ORD-10218,2026-09-04,Delivered_Returned,96.0,Defective Item
+EVT-00219,ORD-10219,2026-10-02,Delivered,0.0,None
+EVT-00220,ORD-10220,2026-03-28,Delivered,0.0,None
+EVT-00221,ORD-10221,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00222,ORD-10222,2026-07-31,Delivered_Returned,78.0,Defective Item
+EVT-00223,ORD-10223,2026-06-30,Delivered,0.0,None
+EVT-00224,ORD-10224,2026-09-08,Delivered_Returned,311.97,Not as Described
+EVT-00225,ORD-10225,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00226,ORD-10226,2026-07-07,Delivered,85.33,Damaged Packaging
+EVT-00227,ORD-10227,2026-03-10,Delivered,0.0,None
+EVT-00228,ORD-10228,2026-03-27,Delivered,0.0,None
+EVT-00229,ORD-10229,2026-07-17,Delivered_Returned,39.99,Wrong Size
+EVT-00230,ORD-10230,2026-06-14,Delivered,0.0,None
+EVT-00231,ORD-10231,2026-09-12,Delivered_Returned,209.96,Not as Described
+EVT-00232,ORD-10232,07-05-2026,Delivered_Returned,67.67,Partial Return
+EVT-00233,ORD-10233,2026-07-02,Delivered,20.17,Damaged Packaging
+EVT-00234,ORD-10234,25/05/2026,Delivered_Returned,41.04,Partial Return
+EVT-00235,ORD-10235,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00236,ORD-10236,2026-09-28,Delivered,0.0,None
+EVT-00237,ORD-10237,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00238,ORD-10238,2026-06-10,Delivered,0.0,None
+EVT-00239,ORD-10239,2026-05-18,Delivered,0.0,None
+EVT-00240,ORD-10240,2026-05-23,Delivered,0.0,None
+EVT-00241,ORD-10241,,In Transit,0.0,None
+EVT-00242,ORD-10242,2026-05-25,Delivered,0.0,None
+EVT-00243,ORD-10243,2026-04-06,Delivered,0.0,None
+EVT-00244,ORD-10244,2026-09-01,Delivered,27.22,Late Delivery Credit
+EVT-00245,ORD-10245,2026-05-08,Delivered,0.0,None
+EVT-00246,ORD-10246,2026-10-03,Delivered_Returned,457.93,Defective Item
+EVT-00247,ORD-10247,13/07/2026,Delivered_Returned,65.8,Partial Return
+EVT-00248,ORD-10248,2026-05-22,Delivered,0.0,None
+EVT-00249,ORD-10249,2026-03-07,Delivered_Returned,31.99,Wrong Size
+EVT-00250,ORD-10250,2026-10-03,Delivered,0.0,None
+EVT-00251,ORD-10251,29-Sep-2026,Delivered,36.63,Late Delivery Credit
+EVT-00252,ORD-10252,06-28-2026,Delivered,0.0,None
+EVT-00253,ORD-10253,2026-09-02,Delivered,0.0,None
+EVT-00254,ORD-10254,2026-07-11,Delivered_Returned,94.99,Defective Item
+EVT-00255,ORD-10255,2026-06-28,Delivered,0.0,None
+EVT-00256,ORD-10256,21/07/2026,Delivered,0.0,None
+EVT-00257,ORD-10257,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00258,ORD-10258,2026-09-27,Delivered,28.79,Late Delivery Credit
+EVT-00259,ORD-10259,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00260,ORD-10260,,In Transit,0.0,None
+EVT-00261,ORD-10261,2026-03-30,Delivered,0.0,None
+EVT-00262,ORD-10262,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00263,ORD-10263,2026-08-15,Delivered,0.0,None
+EVT-00264,ORD-10264,2026-09-13,Delivered,15.81,Price Match
+EVT-00265,ORD-10265,2026-04-27,Delivered,0.0,None
+EVT-00266,ORD-10266,2026-08-10,Delivered_Returned,55.21,Partial Return
+EVT-00267,ORD-10267,2026-07-27,Delivered,0.0,None
+EVT-00268,ORD-10268,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00269,ORD-10269,2026-06-08,Delivered,0.0,None
+EVT-00270,ORD-10270,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00271,ORD-10271,2026-06-21,Delivered,0.0,None
+EVT-00272,ORD-10272,2026-08-16,Delivered,0.0,None
+EVT-00273,ORD-10273,2026-03-13,Delivered_Returned,129.99,Not as Described
+EVT-00274,ORD-10274,03-09-2026,Delivered,0.0,None
+EVT-00275,ORD-10275,16/08/2026,Delivered_Returned,109.99,Not as Described
+EVT-00276,ORD-10276,2026-05-13,Delivered,0.0,None
+EVT-00277,ORD-10277,2026-06-07,Delivered_Returned,27.99,Defective Item
+EVT-00278,ORD-10278,2026-09-11,Delivered,-25.0,Price Match
+EVT-00279,ORD-10279,2026-03-26,Delivered,0.0,None
+EVT-00280,ORD-10280,19-Mar-2026,Delivered_Returned,89.98,Not as Described
+EVT-00281,ORD-10281,2026-05-06,Delivered,0.0,None
+EVT-00282,ORD-10282,2026-06-25,Delivered,0.0,None
+EVT-00283,ORD-10283,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00284,ORD-10284,03-11-2026,Delivered_Returned,79.98,Not as Described
+EVT-00285,ORD-10285,2026-04-13,Delivered,6.07,Price Match
+EVT-00286,ORD-10286,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00287,ORD-10287,01-May-2026,Delivered,0.0,None
+EVT-00288,ORD-10288,2026-07-18,Delivered,0.0,None
+EVT-00289,ORD-10289,2026-05-09,Delivered,33.52,Late Delivery Credit
+EVT-00290,ORD-10290,,Delivered,0.0,None
+EVT-00291,ORD-10291,2026-03-09,Delivered,0.0,None
+EVT-00292,ORD-10292,,In Transit,0.0,None
+EVT-00293,ORD-10293,16/04/2026,Delivered,0.0,None
+EVT-00294,ORD-10294,2026-08-02,Delivered,0.0,None
+EVT-00295,ORD-10295,2026-03-15,Delivered_Returned,385.97,Not as Described
+EVT-00296,ORD-10296,2026-05-02,Delivered_Returned,81.97,Defective Item
+EVT-00297,ORD-10297,2026-08-03,Delivered_Returned,38.0,Wrong Size
+EVT-00298,ORD-10298,2026-06-08,Delivered,0.0,None
+EVT-00299,ORD-10299,22/09/2026,Delivered,0.0,None
+EVT-00300,ORD-10300,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00301,ORD-10301,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00302,ORD-10302,08-12-2026,Delivered,0.0,None
+EVT-00303,ORD-10303,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00304,ORD-10304,2026-08-02,Delivered,0.0,None
+EVT-00305,ORD-10305,,In Transit,0.0,None
+EVT-00306,ORD-10306,26-Sep-2026,Delivered,0.0,None
+EVT-00307,ORD-10307,2026-08-04,Delivered_Returned,65.47,Partial Return
+EVT-00308,ORD-10308,2026-06-18,Delivered,0.0,None
+EVT-00309,ORD-10309,2026-09-07,Delivered,8.3,Damaged Packaging
+EVT-00310,ORD-10310,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00311,ORD-10311,07-Apr-2026,Delivered,0.0,None
+EVT-00312,ORD-10312,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00313,ORD-10313,2026-08-07,Delivered,0.0,None
+EVT-00314,ORD-10314,2026-04-30,Delivered_Returned,31.99,Not as Described
+EVT-00315,ORD-10315,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00316,ORD-10316,08-Oct-2026,Delivered,0.0,None
+EVT-00317,ORD-10317,2026-08-20,Delivered,0.0,None
+EVT-00318,ORD-10318,2026-04-16,Delivered,0.0,None
+EVT-00319,ORD-10319,2026-09-19,Delivered_Returned,104.44,Partial Return
+EVT-00320,ORD-10320,2026-04-25,Delivered,0.0,None
+EVT-00321,ORD-10321,2026-08-22,Delivered_Returned,315.08,Partial Return
+EVT-00322,ORD-10322,2026-07-22,Delivered_Returned,445.95,Wrong Size
+EVT-00323,ORD-10323,2026-07-05,Delivered,0.0,None
+EVT-00324,ORD-10324,2026-08-30,Delivered_Returned,211.99,Not as Described
+EVT-00325,ORD-10325,2026-08-20,Delivered,0.0,None
+EVT-00326,ORD-10326,2026-03-24,Delivered,0.0,None
+EVT-00327,ORD-10327,2026-05-12,Delivered,0.0,None
+EVT-00328,ORD-10328,25/03/2026,Delivered_Returned,47.08,Partial Return
+EVT-00329,ORD-10329,2026-09-04,Delivered,0.0,None
+EVT-00330,ORD-10330,2026-04-17,Delivered,16.78,Damaged Packaging
+EVT-00331,ORD-10331,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00332,ORD-10332,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00333,ORD-10333,2026-07-08,Delivered,14.61,Damaged Packaging
+EVT-00334,ORD-10334,06-27-2026,Delivered,0.0,None
+EVT-00335,ORD-10335,20/07/2026,Delivered,0.0,None
+EVT-00336,ORD-10336,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00337,ORD-10337,2026-07-14,Delivered,0.0,None
+EVT-00338,ORD-10338,2026-07-06,Delivered,0.0,None
+EVT-00339,ORD-10339,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00340,ORD-10340,17/07/2026,Delivered,0.0,None
+EVT-00341,ORD-10341,2026-09-19,Delivered,0.0,None
+EVT-00342,ORD-10342,2026-06-29,Delivered_Returned,129.99,Not as Described
+EVT-00343,ORD-10343,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00344,ORD-10344,2026-05-19,Delivered,0.0,None
+EVT-00345,ORD-10345,2026-06-09,Delivered_Returned,89.98,Wrong Size
+EVT-00346,ORD-10346,08-31-2026,Delivered,0.0,None
+EVT-00347,ORD-10347,2026-09-20,Delivered,0.0,None
+EVT-00348,ORD-10348,2026-05-01,Delivered,0.0,None
+EVT-00349,ORD-10349,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00350,ORD-10350,2026-07-29,Delivered,0.0,None
+EVT-00351,ORD-10351,2026-05-25,Delivered,0.0,None
+EVT-00352,ORD-10352,10/09/2026,Delivered_Returned,19.99,Wrong Size
+EVT-00353,ORD-10353,2026-05-31,Delivered,0.0,None
+EVT-00354,ORD-10354,2026-07-15,Delivered,0.0,None
+EVT-00355,ORD-10355,2026-08-23,Delivered,173.99,Duplicate Refund Entry Error
+EVT-00356,ORD-10356,2026-07-19,Delivered,0.0,None
+EVT-00357,ORD-10357,03-07-2026,Delivered,0.0,None
+EVT-00358,ORD-10358,04-12-2026,Delivered,0.0,None
+EVT-00359,ORD-10359,04-09-2026,Delivered,0.0,None
+EVT-00360,ORD-10360,04-11-2026,Delivered,0.0,None
+EVT-00361,ORD-10361,2026-05-23,Delivered,0.0,None
+EVT-00362,ORD-10362,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00363,ORD-10363,04-16-2026,Delivered,0.0,None
+EVT-00364,ORD-10364,2026-07-03,Delivered_Returned,29.99,Not as Described
+EVT-00365,ORD-10365,25-Sep-2026,Delivered,0.0,None
+EVT-00366,ORD-10366,15/06/2026,Delivered_Returned,114.0,Not as Described
+EVT-00367,ORD-10367,2026-04-03,Delivered,0.0,None
+EVT-00368,ORD-10368,2026-06-29,Delivered,0.0,None
+EVT-00369,ORD-10369,,In Transit,0.0,None
+EVT-00370,ORD-10370,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00371,ORD-10371,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00372,ORD-10372,2026-06-20,Delivered,0.0,None
+EVT-00373,ORD-10373,2026-08-22,Delivered,0.0,None
+EVT-00374,ORD-10374,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00375,ORD-10375,2026-09-13,Delivered,0.0,None
+EVT-00376,ORD-10376,03-27-2026,Delivered,0.0,None
+EVT-00377,ORD-10377,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00378,ORD-10378,2026-09-23,Delivered,0.0,None
+EVT-00379,ORD-10379,09-17-2026,Delivered,0.0,None
+EVT-00380,ORD-10380,2026-09-28,Delivered,0.0,None
+EVT-00381,ORD-10381,2026-09-04,Delivered,0.0,None
+EVT-00382,ORD-10382,2026-10-04,Delivered,0.0,None
+EVT-00383,ORD-10383,,In Transit,0.0,None
+EVT-00384,ORD-10384,2026-07-13,Delivered,141.12,Damaged Packaging
+EVT-00385,ORD-10385,05/09/2026,Delivered_Returned,43.25,Partial Return
+EVT-00386,ORD-10386,2026-05-23,Delivered,0.0,None
+EVT-00387,ORD-10387,2026-08-13,Delivered,15.19,Damaged Packaging
+EVT-00388,ORD-10388,2026-06-29,Delivered,0.0,None
+EVT-00389,ORD-10389,2026-09-01,Delivered,104.6,Price Match
+EVT-00390,ORD-10390,2026-03-29,Delivered,79.86,Damaged Packaging
+EVT-00391,ORD-10391,2026-07-01,Delivered_Returned,59.98,Wrong Size
+EVT-00392,ORD-10392,02/07/2026,Delivered,0.0,None
+EVT-00393,ORD-10393,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00394,ORD-10394,2026-04-17,Delivered,44.13,Price Match
+EVT-00395,ORD-10395,2026-09-14,Delivered,0.0,None
+EVT-00396,ORD-10396,2026-05-21,Delivered_Returned,42.95,Partial Return
+EVT-00397,ORD-10397,2026-09-01,Delivered,0.0,None
+EVT-00398,ORD-10398,2026-07-20,Delivered,0.0,None
+EVT-00399,ORD-10399,2026-08-21,Delivered,0.0,None
+EVT-00400,ORD-10400,2026-07-26,Delivered_Returned,123.97,Defective Item
+EVT-00401,ORD-10401,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00402,ORD-10402,03-29-2026,Delivered,0.0,None
+EVT-00403,ORD-10403,2026-06-22,Delivered,29.19,Price Match
+EVT-00404,ORD-10404,2026-03-11,Delivered,3.52,Price Match
+EVT-00405,ORD-10405,2026-04-11,Delivered,0.0,None
+EVT-00406,ORD-10406,,In Transit,0.0,None
+EVT-00407,ORD-10407,10-02-2026,Delivered,80.95,Damaged Packaging
+EVT-00408,ORD-10408,2026-08-25,Delivered,0.0,None
+EVT-00409,ORD-10409,2026-08-18,Delivered,12.36,Late Delivery Credit
+EVT-00410,ORD-10410,2026-06-16,Delivered,0.0,None
+EVT-00411,ORD-10411,2026-08-03,Delivered,0.0,None
+EVT-00412,ORD-10412,2026-08-22,Delivered_Returned,99.19,Partial Return
+EVT-00413,ORD-10413,2026-04-21,Delivered,0.0,None
+EVT-00414,ORD-10414,2026-05-13,Delivered,10.87,Late Delivery Credit
+EVT-00415,ORD-10415,2026-05-26,Delivered_Returned,63.98,Not as Described
+EVT-00416,ORD-10416,2026-07-09,Delivered,0.0,None
+EVT-00417,ORD-10417,03-26-2026,Delivered_Returned,44.99,Wrong Size
+EVT-00418,ORD-10418,2026-03-28,Delivered_Returned,85.99,Wrong Size
+EVT-00419,ORD-10419,2026-03-16,Delivered,0.0,None
+EVT-00420,ORD-10420,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00421,ORD-10421,20/05/2026,Delivered_Returned,349.96,Not as Described
+EVT-00422,ORD-10422,2026-06-15,Delivered,0.0,None
+EVT-00423,ORD-10423,2026-06-22,Delivered,0.0,None
+EVT-00424,ORD-10424,2026-07-07,Delivered,0.0,None
+EVT-00425,ORD-10425,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00426,ORD-10426,2026-03-28,Delivered,0.0,None
+EVT-00427,ORD-10427,2026-07-11,Delivered,0.0,None
+EVT-00428,ORD-10428,2026-04-19,Delivered,13.49,Late Delivery Credit
+EVT-00429,ORD-10429,2026-06-20,Delivered_Returned,34.99,Defective Item
+EVT-00430,ORD-10430,2026-09-06,Delivered,0.0,None
+EVT-00431,ORD-10431,05-20-2026,Delivered,0.0,None
+EVT-00432,ORD-10432,10-07-2026,Delivered,0.0,None
+EVT-00433,ORD-10433,,In Transit,0.0,None
+EVT-00434,ORD-10434,12-Jul-2026,Delivered,13.36,Late Delivery Credit
+EVT-00435,ORD-10435,06-28-2026,Delivered_Returned,329.96,Not as Described
+EVT-00436,ORD-10436,07-21-2026,Delivered,0.0,None
+EVT-00437,ORD-10437,2026-06-04,Delivered_Returned,92.39,Partial Return
+EVT-00438,ORD-10438,2026-05-05,Delivered,0.0,None
+EVT-00439,ORD-10439,21/03/2026,Delivered,0.0,None
+EVT-00440,ORD-10440,2026-04-21,Delivered_Returned,464.96,Wrong Size
+EVT-00441,ORD-10441,25/08/2026,Delivered,0.0,None
+EVT-00442,ORD-10442,2026-06-18,Delivered,0.0,None
+EVT-00443,ORD-10443,,In Transit,0.0,None
+EVT-00444,ORD-10444,,Cancelled,0.0,Order Cancelled Pre-Dispatch
+EVT-00445,ORD-10445,08-21-2026,Delivered,0.0,None
+EVT-00446,ORD-10446,,In Transit,0.0,None
+EVT-00447,ORD-10447,2026-09-07,Delivered_Returned,73.98,Defective Item
+EVT-00448,ORD-10448,2026-06-05,Delivered,0.0,None
+EVT-00449,ORD-10449,2026-06-14,Delivered,0.0,None
+EVT-00450,ORD-10450,,In Transit,0.0,None
+EVT-00408,ORD-10408,2026-08-25,Delivered,0.0,None
+EVT-00445,ORD-10445,08-21-2026,Delivered,0.0,None
+EVT-00118,ORD-10118,2026-10-03,Delivered,0.0,None
+EVT-00031,ORD-10031,,Delivered,0.0,None
+EVT-00416,ORD-10416,2026-07-09,Delivered,0.0,None
+EVT-00158,ORD-10158,,In Transit,0.0,None
+EVT-00326,ORD-10326,2026-03-24,Delivered,0.0,None
+EVT-00448,ORD-10448,2026-06-05,Delivered,0.0,None

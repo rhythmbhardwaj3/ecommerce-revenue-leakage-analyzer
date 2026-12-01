@@ -1,0 +1,7 @@
+dimension,before_value,after_value,change
+Missing Critical Values,14.0,0.0,-14.0
+Duplicate Records,36.0,0.0,-36.0
+Inconsistent Formats,586.0,0.0,-586.0
+Invalid Entries & Outliers,19.0,0.0,-19.0
+Total Anomalies,655.0,0.0,-655.0
+Overall Quality Score (%),63.63,100.0,36.37

@@ -1,0 +1,632 @@
+source_table,record_id,issue_type,severity,resolution_action,raw_value
+customers,CUST-0005,Duplicate Customer,Medium,Dropped duplicate customer row,CUST-0005
+customers,CUST-0022,Duplicate Customer,Medium,Dropped duplicate customer row,CUST-0022
+customers,CUST-0056,Duplicate Customer,Medium,Dropped duplicate customer row,CUST-0056
+customers,CUST-0012,Missing Email,Low,Filled placeholder email,
+customers,CUST-0047,Missing Email,Low,Filled placeholder email,
+customers,CUST-0083,Missing Email,Low,Filled placeholder email,
+customers,CUST-0001,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0002,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0006,Inconsistent Segment,Low,Standardized to 'VIP',VIP 
+customers,CUST-0008,Inconsistent Segment,Low,Standardized to 'New',new
+customers,CUST-0009,Inconsistent Segment,Low,Standardized to 'Regular',regular
+customers,CUST-0010,Inconsistent Segment,Low,Standardized to 'VIP',high value
+customers,CUST-0013,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0015,Inconsistent Segment,Low,Standardized to 'New',new
+customers,CUST-0016,Inconsistent Segment,Low,Standardized to 'At-Risk',at risk
+customers,CUST-0018,Inconsistent Segment,Low,Standardized to 'Regular',regular
+customers,CUST-0019,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0020,Inconsistent Segment,Low,Standardized to 'VIP',high value
+customers,CUST-0022,Inconsistent Segment,Low,Standardized to 'New',new
+customers,CUST-0023,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0024,Inconsistent Segment,Low,Standardized to 'Regular',regular
+customers,CUST-0025,Inconsistent Segment,Low,Standardized to 'VIP',vip
+customers,CUST-0026,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0027,Inconsistent Segment,Low,Standardized to 'At-Risk',at risk
+customers,CUST-0028,Inconsistent Segment,Low,Standardized to 'At-Risk',At Risk
+customers,CUST-0030,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0031,Inconsistent Segment,Low,Standardized to 'Regular',regular
+customers,CUST-0032,Inconsistent Segment,Low,Standardized to 'At-Risk',at risk
+customers,CUST-0033,Inconsistent Segment,Low,Standardized to 'At-Risk',At Risk
+customers,CUST-0034,Inconsistent Segment,Low,Standardized to 'New',new
+customers,CUST-0035,Inconsistent Segment,Low,Standardized to 'VIP',vip
+customers,CUST-0036,Inconsistent Segment,Low,Standardized to 'VIP',high value
+customers,CUST-0039,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0040,Inconsistent Segment,Low,Standardized to 'At-Risk',at risk
+customers,CUST-0041,Inconsistent Segment,Low,Standardized to 'VIP',high value
+customers,CUST-0044,Inconsistent Segment,Low,Standardized to 'New',new
+customers,CUST-0045,Inconsistent Segment,Low,Standardized to 'VIP',VIP 
+customers,CUST-0046,Inconsistent Segment,Low,Standardized to 'At-Risk',At Risk
+customers,CUST-0047,Inconsistent Segment,Low,Standardized to 'New',new
+customers,CUST-0052,Inconsistent Segment,Low,Standardized to 'VIP',high value
+customers,CUST-0053,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0054,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0055,Inconsistent Segment,Low,Standardized to 'Regular',regular
+customers,CUST-0056,Inconsistent Segment,Low,Standardized to 'VIP',VIP 
+customers,CUST-0057,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0060,Inconsistent Segment,Low,Standardized to 'VIP',VIP 
+customers,CUST-0061,Inconsistent Segment,Low,Standardized to 'Regular',regular
+customers,CUST-0062,Inconsistent Segment,Low,Standardized to 'At-Risk',at risk
+customers,CUST-0065,Inconsistent Segment,Low,Standardized to 'Regular',regular
+customers,CUST-0066,Inconsistent Segment,Low,Standardized to 'VIP',VIP 
+customers,CUST-0067,Inconsistent Segment,Low,Standardized to 'At-Risk',at risk
+customers,CUST-0068,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0069,Inconsistent Segment,Low,Standardized to 'VIP',vip
+customers,CUST-0071,Inconsistent Segment,Low,Standardized to 'VIP',VIP 
+customers,CUST-0075,Inconsistent Segment,Low,Standardized to 'VIP',vip
+customers,CUST-0077,Inconsistent Segment,Low,Standardized to 'New',new
+customers,CUST-0078,Inconsistent Segment,Low,Standardized to 'Regular',regular
+customers,CUST-0079,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0082,Inconsistent Segment,Low,Standardized to 'Regular',regular
+customers,CUST-0084,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0085,Inconsistent Segment,Low,Standardized to 'Regular',Standard
+customers,CUST-0086,Inconsistent Segment,Low,Standardized to 'VIP',high value
+customers,CUST-0087,Inconsistent Segment,Low,Standardized to 'At-Risk',at risk
+customers,CUST-0088,Inconsistent Segment,Low,Standardized to 'At-Risk',At Risk
+customers,CUST-0090,Inconsistent Segment,Low,Standardized to 'Regular',regular
+customers,CUST-0093,Inconsistent Segment,Low,Standardized to 'New',new
+customers,CUST-0094,Inconsistent Segment,Low,Standardized to 'New',new
+customers,CUST-0095,Inconsistent Segment,Low,Standardized to 'VIP',vip
+customers,CUST-0096,Inconsistent Segment,Low,Standardized to 'VIP',vip
+customers,CUST-0097,Inconsistent Segment,Low,Standardized to 'VIP',high value
+customers,CUST-0098,Inconsistent Segment,Low,Standardized to 'At-Risk',At Risk
+customers,CUST-0099,Inconsistent Segment,Low,Standardized to 'New',new
+products,PROD-002,Inconsistent Category,Low,Standardized to 'Electronics',elec
+products,PROD-005,Inconsistent Category,Low,Standardized to 'Electronics',elec
+products,PROD-008,Inconsistent Category,Low,Standardized to 'Apparel',clothing
+products,PROD-010,Inconsistent Category,Low,Standardized to 'Apparel',clothing
+products,PROD-013,Inconsistent Category,Low,Standardized to 'Home & Kitchen',home
+products,PROD-015,Inconsistent Category,Low,Standardized to 'Home & Kitchen',home
+products,PROD-018,Inconsistent Category,Low,Standardized to 'Beauty & Personal Care',beauty
+products,PROD-020,Inconsistent Category,Low,Standardized to 'Beauty & Personal Care',beauty
+products,PROD-022,Inconsistent Category,Low,Standardized to 'Sports & Fitness',sports
+products,PROD-024,Inconsistent Category,Low,Standardized to 'Sports & Fitness',sports
+products,PROD-002,Currency Format String,Low,Parsed numeric list_price=39.99, $39.99 
+products,PROD-009,Currency Format String,Low,Parsed numeric list_price=94.99, $94.99 
+products,PROD-017,Currency Format String,Low,Parsed numeric list_price=38.0, $38.00 
+products,PROD-003,Missing Unit Cost,High,Imputed via category median margin (47.67),
+products,PROD-013,Missing Unit Cost,High,Imputed via category median margin (40.46),
+products,PROD-021,Missing Unit Cost,High,Imputed via category median margin (40.91),
+orders,ORD-10408,Duplicate Transaction,High,Removed duplicate order_id,TXN-50408
+orders,ORD-10445,Duplicate Transaction,High,Removed duplicate order_id,TXN-50445
+orders,ORD-10118,Duplicate Transaction,High,Removed duplicate order_id,TXN-50118
+orders,ORD-10031,Duplicate Transaction,High,Removed duplicate order_id,TXN-50031
+orders,ORD-10416,Duplicate Transaction,High,Removed duplicate order_id,TXN-50416
+orders,ORD-10158,Duplicate Transaction,High,Removed duplicate order_id,TXN-50158
+orders,ORD-10326,Duplicate Transaction,High,Removed duplicate order_id,TXN-50326
+orders,ORD-10448,Duplicate Transaction,High,Removed duplicate order_id,TXN-50448
+orders,ORD-10269,Duplicate Transaction,High,Removed duplicate order_id,TXN-50269
+orders,ORD-10298,Duplicate Transaction,High,Removed duplicate order_id,TXN-50298
+orders,ORD-10132,Duplicate Transaction,High,Removed duplicate order_id,TXN-50132
+orders,ORD-10431,Duplicate Transaction,High,Removed duplicate order_id,TXN-50431
+orders,ORD-10071,Duplicate Transaction,High,Removed duplicate order_id,TXN-50071
+orders,ORD-10141,Duplicate Transaction,High,Removed duplicate order_id,TXN-50141
+orders,ORD-10317,Duplicate Transaction,High,Removed duplicate order_id,TXN-50317
+orders,ORD-10077,Invalid Order Date,High,Quarantined order with unparseable date,2099-13-45
+orders,ORD-10260,Invalid Order Date,High,Quarantined order with unparseable date,2099-13-45
+orders,ORD-10002,Non-ISO Date Format,Low,Normalized to 2026-04-21,04-21-2026
+orders,ORD-10003,Non-ISO Date Format,Low,Normalized to 2026-08-12,08-12-2026
+orders,ORD-10005,Non-ISO Date Format,Low,Normalized to 2026-09-05,09-05-2026
+orders,ORD-10007,Non-ISO Date Format,Low,Normalized to 2026-05-22,22/05/2026
+orders,ORD-10008,Non-ISO Date Format,Low,Normalized to 2026-08-20,20-Aug-2026
+orders,ORD-10009,Non-ISO Date Format,Low,Normalized to 2026-06-11,06-11-2026
+orders,ORD-10011,Non-ISO Date Format,Low,Normalized to 2026-06-24,24/06/2026
+orders,ORD-10021,Non-ISO Date Format,Low,Normalized to 2026-04-09,09/04/2026
+orders,ORD-10033,Non-ISO Date Format,Low,Normalized to 2026-04-28,28/04/2026
+orders,ORD-10035,Non-ISO Date Format,Low,Normalized to 2026-06-14,14/06/2026
+orders,ORD-10039,Non-ISO Date Format,Low,Normalized to 2026-08-01,01/08/2026
+orders,ORD-10042,Non-ISO Date Format,Low,Normalized to 2026-04-02,02/04/2026
+orders,ORD-10044,Non-ISO Date Format,Low,Normalized to 2026-05-13,13/05/2026
+orders,ORD-10046,Non-ISO Date Format,Low,Normalized to 2026-04-29,04-29-2026
+orders,ORD-10048,Non-ISO Date Format,Low,Normalized to 2026-06-10,10-Jun-2026
+orders,ORD-10052,Non-ISO Date Format,Low,Normalized to 2026-06-25,06-25-2026
+orders,ORD-10054,Non-ISO Date Format,Low,Normalized to 2026-04-04,04-04-2026
+orders,ORD-10057,Non-ISO Date Format,Low,Normalized to 2026-03-01,01/03/2026
+orders,ORD-10060,Non-ISO Date Format,Low,Normalized to 2026-05-10,10-May-2026
+orders,ORD-10063,Non-ISO Date Format,Low,Normalized to 2026-07-22,07-22-2026
+orders,ORD-10064,Non-ISO Date Format,Low,Normalized to 2026-07-08,08/07/2026
+orders,ORD-10065,Non-ISO Date Format,Low,Normalized to 2026-09-26,26/09/2026
+orders,ORD-10066,Non-ISO Date Format,Low,Normalized to 2026-04-06,06-Apr-2026
+orders,ORD-10073,Non-ISO Date Format,Low,Normalized to 2026-04-30,30/04/2026
+orders,ORD-10075,Non-ISO Date Format,Low,Normalized to 2026-07-08,08/07/2026
+orders,ORD-10082,Non-ISO Date Format,Low,Normalized to 2026-03-12,12/03/2026
+orders,ORD-10084,Non-ISO Date Format,Low,Normalized to 2026-03-14,14/03/2026
+orders,ORD-10106,Non-ISO Date Format,Low,Normalized to 2026-05-27,27-May-2026
+orders,ORD-10107,Non-ISO Date Format,Low,Normalized to 2026-06-24,06-24-2026
+orders,ORD-10110,Non-ISO Date Format,Low,Normalized to 2026-05-13,13/05/2026
+orders,ORD-10113,Non-ISO Date Format,Low,Normalized to 2026-06-03,03/06/2026
+orders,ORD-10117,Non-ISO Date Format,Low,Normalized to 2026-05-11,11/05/2026
+orders,ORD-10120,Non-ISO Date Format,Low,Normalized to 2026-08-31,08-31-2026
+orders,ORD-10121,Non-ISO Date Format,Low,Normalized to 2026-08-13,13/08/2026
+orders,ORD-10122,Non-ISO Date Format,Low,Normalized to 2026-05-14,05-14-2026
+orders,ORD-10127,Non-ISO Date Format,Low,Normalized to 2026-08-27,27/08/2026
+orders,ORD-10132,Non-ISO Date Format,Low,Normalized to 2026-03-31,31-Mar-2026
+orders,ORD-10133,Non-ISO Date Format,Low,Normalized to 2026-05-03,03/05/2026
+orders,ORD-10138,Non-ISO Date Format,Low,Normalized to 2026-05-24,24/05/2026
+orders,ORD-10147,Non-ISO Date Format,Low,Normalized to 2026-05-16,16/05/2026
+orders,ORD-10149,Non-ISO Date Format,Low,Normalized to 2026-07-23,23-Jul-2026
+orders,ORD-10150,Non-ISO Date Format,Low,Normalized to 2026-08-21,21/08/2026
+orders,ORD-10154,Non-ISO Date Format,Low,Normalized to 2026-03-27,27/03/2026
+orders,ORD-10158,Non-ISO Date Format,Low,Normalized to 2026-07-30,30-Jul-2026
+orders,ORD-10163,Non-ISO Date Format,Low,Normalized to 2026-09-29,29/09/2026
+orders,ORD-10165,Non-ISO Date Format,Low,Normalized to 2026-08-09,08-09-2026
+orders,ORD-10171,Non-ISO Date Format,Low,Normalized to 2026-05-10,10/05/2026
+orders,ORD-10173,Non-ISO Date Format,Low,Normalized to 2026-06-21,21/06/2026
+orders,ORD-10174,Non-ISO Date Format,Low,Normalized to 2026-07-24,24-Jul-2026
+orders,ORD-10175,Non-ISO Date Format,Low,Normalized to 2026-04-04,04-04-2026
+orders,ORD-10177,Non-ISO Date Format,Low,Normalized to 2026-06-25,25/06/2026
+orders,ORD-10180,Non-ISO Date Format,Low,Normalized to 2026-04-21,04-21-2026
+orders,ORD-10185,Non-ISO Date Format,Low,Normalized to 2026-03-22,22/03/2026
+orders,ORD-10191,Non-ISO Date Format,Low,Normalized to 2026-09-16,16/09/2026
+orders,ORD-10192,Non-ISO Date Format,Low,Normalized to 2026-03-15,15/03/2026
+orders,ORD-10193,Non-ISO Date Format,Low,Normalized to 2026-04-08,08/04/2026
+orders,ORD-10194,Non-ISO Date Format,Low,Normalized to 2026-06-04,04-Jun-2026
+orders,ORD-10195,Non-ISO Date Format,Low,Normalized to 2026-09-17,17-Sep-2026
+orders,ORD-10196,Non-ISO Date Format,Low,Normalized to 2026-03-03,03/03/2026
+orders,ORD-10197,Non-ISO Date Format,Low,Normalized to 2026-04-06,06/04/2026
+orders,ORD-10206,Non-ISO Date Format,Low,Normalized to 2026-05-11,11-May-2026
+orders,ORD-10207,Non-ISO Date Format,Low,Normalized to 2026-07-26,26/07/2026
+orders,ORD-10208,Non-ISO Date Format,Low,Normalized to 2026-05-30,30/05/2026
+orders,ORD-10210,Non-ISO Date Format,Low,Normalized to 2026-04-06,04-06-2026
+orders,ORD-10216,Non-ISO Date Format,Low,Normalized to 2026-03-19,19-Mar-2026
+orders,ORD-10222,Non-ISO Date Format,Low,Normalized to 2026-07-25,25/07/2026
+orders,ORD-10227,Non-ISO Date Format,Low,Normalized to 2026-03-06,06/03/2026
+orders,ORD-10240,Non-ISO Date Format,Low,Normalized to 2026-05-20,20/05/2026
+orders,ORD-10241,Non-ISO Date Format,Low,Normalized to 2026-06-18,18/06/2026
+orders,ORD-10243,Non-ISO Date Format,Low,Normalized to 2026-04-04,04-04-2026
+orders,ORD-10244,Non-ISO Date Format,Low,Normalized to 2026-08-30,30/08/2026
+orders,ORD-10249,Non-ISO Date Format,Low,Normalized to 2026-03-03,03-Mar-2026
+orders,ORD-10250,Non-ISO Date Format,Low,Normalized to 2026-09-30,30/09/2026
+orders,ORD-10252,Non-ISO Date Format,Low,Normalized to 2026-06-21,06-21-2026
+orders,ORD-10258,Non-ISO Date Format,Low,Normalized to 2026-09-21,09-21-2026
+orders,ORD-10259,Non-ISO Date Format,Low,Normalized to 2026-09-28,09-28-2026
+orders,ORD-10261,Non-ISO Date Format,Low,Normalized to 2026-03-27,03-27-2026
+orders,ORD-10262,Non-ISO Date Format,Low,Normalized to 2026-06-24,24/06/2026
+orders,ORD-10267,Non-ISO Date Format,Low,Normalized to 2026-07-20,07-20-2026
+orders,ORD-10274,Non-ISO Date Format,Low,Normalized to 2026-03-02,03-02-2026
+orders,ORD-10279,Non-ISO Date Format,Low,Normalized to 2026-03-22,22/03/2026
+orders,ORD-10282,Non-ISO Date Format,Low,Normalized to 2026-06-18,18/06/2026
+orders,ORD-10284,Non-ISO Date Format,Low,Normalized to 2026-03-05,05/03/2026
+orders,ORD-10285,Non-ISO Date Format,Low,Normalized to 2026-04-08,08/04/2026
+orders,ORD-10286,Non-ISO Date Format,Low,Normalized to 2026-04-12,04-12-2026
+orders,ORD-10289,Non-ISO Date Format,Low,Normalized to 2026-05-04,05-04-2026
+orders,ORD-10293,Non-ISO Date Format,Low,Normalized to 2026-04-13,13/04/2026
+orders,ORD-10295,Non-ISO Date Format,Low,Normalized to 2026-03-10,03-10-2026
+orders,ORD-10297,Non-ISO Date Format,Low,Normalized to 2026-08-01,01/08/2026
+orders,ORD-10298,Non-ISO Date Format,Low,Normalized to 2026-06-01,01/06/2026
+orders,ORD-10302,Non-ISO Date Format,Low,Normalized to 2026-08-05,08-05-2026
+orders,ORD-10314,Non-ISO Date Format,Low,Normalized to 2026-04-28,28/04/2026
+orders,ORD-10324,Non-ISO Date Format,Low,Normalized to 2026-08-24,24/08/2026
+orders,ORD-10331,Non-ISO Date Format,Low,Normalized to 2026-04-12,12-Apr-2026
+orders,ORD-10333,Non-ISO Date Format,Low,Normalized to 2026-07-03,03/07/2026
+orders,ORD-10336,Non-ISO Date Format,Low,Normalized to 2026-05-22,22/05/2026
+orders,ORD-10337,Non-ISO Date Format,Low,Normalized to 2026-07-12,07-12-2026
+orders,ORD-10342,Non-ISO Date Format,Low,Normalized to 2026-06-22,22/06/2026
+orders,ORD-10343,Non-ISO Date Format,Low,Normalized to 2026-06-05,05-Jun-2026
+orders,ORD-10344,Non-ISO Date Format,Low,Normalized to 2026-05-17,17/05/2026
+orders,ORD-10346,Non-ISO Date Format,Low,Normalized to 2026-08-27,27/08/2026
+orders,ORD-10350,Non-ISO Date Format,Low,Normalized to 2026-07-22,22/07/2026
+orders,ORD-10353,Non-ISO Date Format,Low,Normalized to 2026-05-24,24/05/2026
+orders,ORD-10356,Non-ISO Date Format,Low,Normalized to 2026-07-15,07-15-2026
+orders,ORD-10357,Non-ISO Date Format,Low,Normalized to 2026-03-05,05-Mar-2026
+orders,ORD-10363,Non-ISO Date Format,Low,Normalized to 2026-04-11,04-11-2026
+orders,ORD-10364,Non-ISO Date Format,Low,Normalized to 2026-06-26,26/06/2026
+orders,ORD-10368,Non-ISO Date Format,Low,Normalized to 2026-06-25,25/06/2026
+orders,ORD-10370,Non-ISO Date Format,Low,Normalized to 2026-09-13,13-Sep-2026
+orders,ORD-10380,Non-ISO Date Format,Low,Normalized to 2026-09-21,09-21-2026
+orders,ORD-10382,Non-ISO Date Format,Low,Normalized to 2026-10-02,10-02-2026
+orders,ORD-10393,Non-ISO Date Format,Low,Normalized to 2026-07-18,07-18-2026
+orders,ORD-10394,Non-ISO Date Format,Low,Normalized to 2026-04-15,15/04/2026
+orders,ORD-10396,Non-ISO Date Format,Low,Normalized to 2026-05-17,17-May-2026
+orders,ORD-10403,Non-ISO Date Format,Low,Normalized to 2026-06-16,06-16-2026
+orders,ORD-10404,Non-ISO Date Format,Low,Normalized to 2026-03-07,07/03/2026
+orders,ORD-10408,Non-ISO Date Format,Low,Normalized to 2026-08-21,08-21-2026
+orders,ORD-10409,Non-ISO Date Format,Low,Normalized to 2026-08-15,15/08/2026
+orders,ORD-10410,Non-ISO Date Format,Low,Normalized to 2026-06-14,14/06/2026
+orders,ORD-10414,Non-ISO Date Format,Low,Normalized to 2026-05-06,06/05/2026
+orders,ORD-10420,Non-ISO Date Format,Low,Normalized to 2026-03-10,03-10-2026
+orders,ORD-10422,Non-ISO Date Format,Low,Normalized to 2026-06-11,11-Jun-2026
+orders,ORD-10423,Non-ISO Date Format,Low,Normalized to 2026-06-15,06-15-2026
+orders,ORD-10428,Non-ISO Date Format,Low,Normalized to 2026-04-15,04-15-2026
+orders,ORD-10438,Non-ISO Date Format,Low,Normalized to 2026-05-01,05-01-2026
+orders,ORD-10441,Non-ISO Date Format,Low,Normalized to 2026-08-22,22/08/2026
+orders,ORD-10443,Non-ISO Date Format,Low,Normalized to 2026-06-04,04-Jun-2026
+orders,ORD-10445,Non-ISO Date Format,Low,Normalized to 2026-08-18,18-Aug-2026
+orders,ORD-10001,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10002,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10003,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10004,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10005,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10006,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10007,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10008,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10010,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10011,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10012,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10014,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10015,Inconsistent Status,Low,Standardized to 'Pending',In Transit
+orders,ORD-10016,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10018,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10019,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10020,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10021,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10022,Inconsistent Status,Low,Standardized to 'Returned',returned
+orders,ORD-10023,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10024,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10025,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10028,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10029,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10030,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10031,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10032,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10033,Inconsistent Status,Low,Standardized to 'Pending',In Transit
+orders,ORD-10034,Inconsistent Status,Low,Standardized to 'Pending',pending
+orders,ORD-10035,Inconsistent Status,Low,Standardized to 'Cancelled',CANCELLED
+orders,ORD-10037,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10038,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10039,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10040,Inconsistent Status,Low,Standardized to 'Pending',pending
+orders,ORD-10041,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10042,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10043,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10044,Inconsistent Status,Low,Standardized to 'Pending',In Transit
+orders,ORD-10045,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10046,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10047,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10048,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10049,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10050,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10052,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10053,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10054,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10055,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10056,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10057,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10059,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10060,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10061,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10062,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10064,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10065,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10066,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10067,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10070,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10071,Inconsistent Status,Low,Standardized to 'Pending',pending
+orders,ORD-10072,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10073,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10074,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10075,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10076,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10078,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10079,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10081,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10082,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10083,Inconsistent Status,Low,Standardized to 'Pending',pending
+orders,ORD-10084,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10085,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10086,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10087,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10089,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10090,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10092,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10093,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10094,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10096,Inconsistent Status,Low,Standardized to 'Cancelled',CANCELLED
+orders,ORD-10097,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10098,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10101,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10103,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10104,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10105,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10106,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10108,Inconsistent Status,Low,Standardized to 'Pending',pending
+orders,ORD-10109,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10110,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10111,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10112,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10114,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10115,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10116,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10117,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10118,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10119,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10120,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10124,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10125,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10127,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10128,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10131,Inconsistent Status,Low,Standardized to 'Pending',pending
+orders,ORD-10132,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10133,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10135,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10136,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10137,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10138,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10139,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10140,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10141,Inconsistent Status,Low,Standardized to 'Cancelled',CANCELLED
+orders,ORD-10142,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10143,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10144,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10145,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10146,Inconsistent Status,Low,Standardized to 'Returned',returned
+orders,ORD-10148,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10149,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10150,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10151,Inconsistent Status,Low,Standardized to 'Pending',pending
+orders,ORD-10154,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10155,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10156,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10157,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10159,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10160,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10161,Inconsistent Status,Low,Standardized to 'Pending',In Transit
+orders,ORD-10162,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10165,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10167,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10168,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10169,Inconsistent Status,Low,Standardized to 'Returned',returned
+orders,ORD-10170,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10171,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10172,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10174,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10175,Inconsistent Status,Low,Standardized to 'Pending',pending
+orders,ORD-10176,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10177,Inconsistent Status,Low,Standardized to 'Pending',pending
+orders,ORD-10178,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10181,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10182,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10183,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10184,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10185,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10186,Inconsistent Status,Low,Standardized to 'Returned',returned
+orders,ORD-10187,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10188,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10189,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10190,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10192,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10195,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10198,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10200,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10201,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10202,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10203,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10204,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10205,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10206,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10207,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10208,Inconsistent Status,Low,Standardized to 'Pending',In Transit
+orders,ORD-10209,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10210,Inconsistent Status,Low,Standardized to 'Cancelled',CANCELLED
+orders,ORD-10211,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10212,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10213,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10214,Inconsistent Status,Low,Standardized to 'Cancelled',CANCELLED
+orders,ORD-10215,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10217,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10218,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10219,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10220,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10222,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10223,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10226,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10227,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10228,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10232,Inconsistent Status,Low,Standardized to 'Returned',returned
+orders,ORD-10233,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10234,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10236,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10237,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10238,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10239,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10241,Inconsistent Status,Low,Standardized to 'Pending',pending
+orders,ORD-10242,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10243,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10245,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10247,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10249,Inconsistent Status,Low,Standardized to 'Returned',returned
+orders,ORD-10250,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10251,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10252,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10253,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10254,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10255,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10257,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10258,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10259,Inconsistent Status,Low,Standardized to 'Cancelled',CANCELLED
+orders,ORD-10261,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10262,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10263,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10264,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10265,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10266,Inconsistent Status,Low,Standardized to 'Returned',returned
+orders,ORD-10267,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10268,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10269,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10270,Inconsistent Status,Low,Standardized to 'Cancelled',CANCELLED
+orders,ORD-10271,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10272,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10273,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10274,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10276,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10278,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10279,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10280,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10281,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10282,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10283,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10285,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10286,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10287,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10288,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10289,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10290,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10291,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10292,Inconsistent Status,Low,Standardized to 'Pending',In Transit
+orders,ORD-10293,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10294,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10296,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10297,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10298,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10299,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10300,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10301,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10302,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10303,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10305,Inconsistent Status,Low,Standardized to 'Pending',pending
+orders,ORD-10306,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10307,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10308,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10309,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10311,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10313,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10314,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10315,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10316,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10317,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10318,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10319,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10321,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10322,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10324,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10325,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10326,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10327,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10328,Inconsistent Status,Low,Standardized to 'Returned',returned
+orders,ORD-10329,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10332,Inconsistent Status,Low,Standardized to 'Cancelled',CANCELLED
+orders,ORD-10333,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10334,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10335,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10336,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10338,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10339,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10340,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10341,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10342,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10343,Inconsistent Status,Low,Standardized to 'Cancelled',CANCELLED
+orders,ORD-10344,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10345,Inconsistent Status,Low,Standardized to 'Returned',returned
+orders,ORD-10347,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10348,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10349,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10350,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10353,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10354,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10356,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10357,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10358,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10359,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10360,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10361,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10362,Inconsistent Status,Low,Standardized to 'Cancelled',CANCELLED
+orders,ORD-10364,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10366,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10367,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10368,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10369,Inconsistent Status,Low,Standardized to 'Pending',In Transit
+orders,ORD-10370,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10372,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10373,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10374,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10375,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10376,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10377,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10378,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10379,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10380,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10381,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10382,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10384,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10386,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10389,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10390,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10391,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10392,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10393,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10394,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10395,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10396,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10397,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10398,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10399,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10400,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10403,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10405,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10406,Inconsistent Status,Low,Standardized to 'Pending',pending
+orders,ORD-10407,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10408,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10409,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10412,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10413,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10416,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10417,Inconsistent Status,Low,Standardized to 'Returned',RETURNED
+orders,ORD-10418,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10419,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10420,Inconsistent Status,Low,Standardized to 'Cancelled',cancel
+orders,ORD-10422,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10423,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10425,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10426,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10429,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10430,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10431,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10434,Inconsistent Status,Low,Standardized to 'Delivered',Complete
+orders,ORD-10436,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10438,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10439,Inconsistent Status,Low,Standardized to 'Delivered',delivrd
+orders,ORD-10440,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10441,Inconsistent Status,Low,Standardized to 'Delivered',delivered
+orders,ORD-10442,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10444,Inconsistent Status,Low,Standardized to 'Cancelled',canceled
+orders,ORD-10445,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10446,Inconsistent Status,Low,Standardized to 'Pending',In Transit
+orders,ORD-10447,Inconsistent Status,Low,Standardized to 'Returned',refunded
+orders,ORD-10449,Inconsistent Status,Low,Standardized to 'Delivered',DELIVERED 
+orders,ORD-10450,Inconsistent Status,Low,Standardized to 'Pending',In Transit
+orders,ORD-10018,Missing/Unknown Customer,Medium,Assigned to CUST-GUEST,nan
+orders,ORD-10094,Missing/Unknown Customer,Medium,Assigned to CUST-GUEST,nan
+orders,ORD-10211,Missing/Unknown Customer,Medium,Assigned to CUST-GUEST,nan
+orders,ORD-10340,Missing/Unknown Customer,Medium,Assigned to CUST-GUEST,nan
+orders,ORD-10055,Invalid Shipping Cost,Medium,Replaced negative/null shipping with median (9.33),-8.02
+orders,ORD-10188,Invalid Shipping Cost,Medium,Replaced negative/null shipping with median (9.33),-8.32
+orders,ORD-10302,Invalid Shipping Cost,Medium,Replaced negative/null shipping with median (9.33),-10.18
+order_items,ITEM-00121,Duplicate Order Item,Medium,Dropped duplicate line item,ORD-10071
+order_items,ITEM-00417,Duplicate Order Item,Medium,Dropped duplicate line item,ORD-10247
+order_items,ITEM-00335,Duplicate Order Item,Medium,Dropped duplicate line item,ORD-10201
+order_items,ITEM-00351,Duplicate Order Item,Medium,Dropped duplicate line item,ORD-10208
+order_items,ITEM-00413,Duplicate Order Item,Medium,Dropped duplicate line item,ORD-10246
+order_items,ITEM-00555,Duplicate Order Item,Medium,Dropped duplicate line item,ORD-10339
+order_items,ITEM-00077,Duplicate Order Item,Medium,Dropped duplicate line item,ORD-10047
+order_items,ITEM-00315,Duplicate Order Item,Medium,Dropped duplicate line item,ORD-10190
+order_items,ITEM-00248,Duplicate Order Item,Medium,Dropped duplicate line item,ORD-10148
+order_items,ITEM-00339,Duplicate Order Item,Medium,Dropped duplicate line item,ORD-10203
+order_items,ITEM-00015,Currency Format String,Low,Parsed numeric unit_price=25.99, $25.99 
+order_items,ITEM-00120,Currency Format String,Low,Parsed numeric unit_price=59.99, $59.99 
+order_items,ITEM-00299,Currency Format String,Low,Parsed numeric unit_price=129.99, $129.99 
+order_items,ITEM-00444,Currency Format String,Low,Parsed numeric unit_price=19.99, $19.99 
+order_items,ITEM-00025,Invalid Quantity (<=0),High,Quarantined invalid line item,-1.0
+order_items,ITEM-00088,Invalid Quantity (<=0),High,Quarantined invalid line item,0.0
+order_items,ITEM-00190,Invalid Quantity (<=0),High,Quarantined invalid line item,-1.0
+order_items,ITEM-00333,Invalid Quantity (<=0),High,Quarantined invalid line item,0.0
+order_items,ITEM-00412,Invalid Quantity (<=0),High,Quarantined invalid line item,-2.0
+order_items,ITEM-00610,Invalid Quantity (<=0),High,Quarantined invalid line item,-1.0
+order_items,ITEM-00042,Orphan Product ID,High,Quarantined unmapped product reference,PROD-999
+order_items,ITEM-00275,Orphan Product ID,High,Quarantined unmapped product reference,PROD-999
+order_items,ITEM-00518,Orphan Product ID,High,Quarantined unmapped product reference,PROD-999
+refunds_deliveries,EVT-00408,Duplicate Refund/Delivery Event,Medium,Dropped duplicate event,ORD-10408
+refunds_deliveries,EVT-00445,Duplicate Refund/Delivery Event,Medium,Dropped duplicate event,ORD-10445
+refunds_deliveries,EVT-00118,Duplicate Refund/Delivery Event,Medium,Dropped duplicate event,ORD-10118
+refunds_deliveries,EVT-00031,Duplicate Refund/Delivery Event,Medium,Dropped duplicate event,ORD-10031
+refunds_deliveries,EVT-00416,Duplicate Refund/Delivery Event,Medium,Dropped duplicate event,ORD-10416
+refunds_deliveries,EVT-00158,Duplicate Refund/Delivery Event,Medium,Dropped duplicate event,ORD-10158
+refunds_deliveries,EVT-00326,Duplicate Refund/Delivery Event,Medium,Dropped duplicate event,ORD-10326
+refunds_deliveries,EVT-00448,Duplicate Refund/Delivery Event,Medium,Dropped duplicate event,ORD-10448
+refunds_deliveries,EVT-00031,Missing Delivery Date,Low,Imputed order_date + 3d (2026-08-01),nan
+refunds_deliveries,EVT-00145,Missing Delivery Date,Low,Imputed order_date + 3d (2026-07-06),nan
+refunds_deliveries,EVT-00290,Missing Delivery Date,Low,Imputed order_date + 3d (2026-04-20),nan
+refunds_deliveries,EVT-00066,Excess Refund (> Gross),High,Capped refund from 55.10 to order gross 38.00,55.1
+refunds_deliveries,EVT-00112,Negative Refund Amount,High,Reset negative refund to 0.0,-25.0
+refunds_deliveries,EVT-00199,Excess Refund (> Gross),High,Capped refund from 40.59 to order gross 27.99,40.59
+refunds_deliveries,EVT-00278,Negative Refund Amount,High,Reset negative refund to 0.0,-25.0
+refunds_deliveries,EVT-00355,Excess Refund (> Gross),High,Capped refund from 173.99 to order gross 119.99,173.99

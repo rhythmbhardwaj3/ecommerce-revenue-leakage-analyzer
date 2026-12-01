@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_cost,list_price
+PROD-001,Wireless Noise-Canceling Headphones,Electronics,95.0,179.99
+PROD-002,USB-C Fast Charging Hub,Electronics,14.0,39.99
+PROD-003,Mechanical Gaming Keyboard,Electronics,47.67,109.99
+PROD-004,4K Webcam Pro,Electronics,52.0,119.99
+PROD-005,Smart Fitness Watch,Electronics,65.0,149.99
+PROD-006,Portable SSD 1TB,Electronics,58.0,114.99
+PROD-007,Cotton Crewneck Sweatshirt,Apparel,16.0,44.99
+PROD-008,Slim Fit Chino Trousers,Apparel,22.0,59.99
+PROD-009,Waterproof Rain Jacket,Apparel,38.0,94.99
+PROD-010,Performance Running Socks (3-Pack),Apparel,5.5,19.99
+PROD-011,Merino Wool Beanie,Apparel,9.0,29.99
+PROD-012,Ceramic Pour-Over Coffee Maker,Home & Kitchen,18.0,49.99
+PROD-013,Stainless Steel Air Fryer 5L,Home & Kitchen,40.46,119.99
+PROD-014,Bamboo Cutting Board Set,Home & Kitchen,11.0,34.99
+PROD-015,Vacuum Insulated Travel Mug,Home & Kitchen,8.5,27.99
+PROD-016,Cast Iron Skillet 12-Inch,Home & Kitchen,21.0,54.99
+PROD-017,Vitamin C Brightening Serum,Beauty & Personal Care,9.0,38.0
+PROD-018,Hydrating Ceramide Moisturizer,Beauty & Personal Care,8.0,32.0
+PROD-019,Botanical Scalp Shampoo,Beauty & Personal Care,7.0,26.0
+PROD-020,Mineral Sunscreen SPF 50,Beauty & Personal Care,6.5,24.5
+PROD-021,Adjustable Dumbbell Pair 20kg,Sports & Fitness,40.91,129.99
+PROD-022,Non-Slip TPE Yoga Mat,Sports & Fitness,12.0,36.99
+PROD-023,Resistance Band Training Kit,Sports & Fitness,9.5,29.99
+PROD-024,Insulated Hydration Flask 1L,Sports & Fitness,10.0,31.99
+PROD-025,Foam Muscle Recovery Roller,Sports & Fitness,8.0,25.99
