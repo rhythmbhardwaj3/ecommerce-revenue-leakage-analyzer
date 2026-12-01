@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment variables / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Generated local artifacts (raw & cleaned CSVs are tracked; SQLite DB auto-builds on startup)
+*.log
+data/warehouse/*.db
